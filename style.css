@@ -201,3 +201,6 @@
       .card-service { padding: 1.5rem; }
       .founder-block { padding: 1.8rem; }
     }
+    .navbar-toggler{
+      color: #fff!important;
+    }
